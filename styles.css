@@ -643,6 +643,42 @@ body {
         height: 400px;
     }
     
+    .f-wrapper {
+        bottom: 15vmin;
+    }
+    
+    .f-wrapper--2 {
+        bottom: 12%;
+    }
+    
+    .f-wrapper--3 {
+        bottom: 10%;
+    }
+    
+    .f-wrapper--4 {
+        bottom: 8%;
+    }
+    
+    .f-wrapper--5 {
+        bottom: 6%;
+    }
+    
+    .f-wrapper--6 {
+        bottom: 4%;
+    }
+    
+    .f-wrapper--7 {
+        bottom: 2%;
+    }
+    
+    .f-wrapper--8 {
+        bottom: 0%;
+    }
+    
+    .f-wrapper--9 {
+        bottom: -2%;
+    }
+    
     .balloon {
         width: 25px;
         height: 35px;
@@ -666,6 +702,42 @@ body {
     .bouquet-wrapper {
         width: 250px;
         height: 350px;
+    }
+    
+    .f-wrapper {
+        bottom: 20vmin;
+    }
+    
+    .f-wrapper--2 {
+        bottom: 18%;
+    }
+    
+    .f-wrapper--3 {
+        bottom: 16%;
+    }
+    
+    .f-wrapper--4 {
+        bottom: 14%;
+    }
+    
+    .f-wrapper--5 {
+        bottom: 12%;
+    }
+    
+    .f-wrapper--6 {
+        bottom: 10%;
+    }
+    
+    .f-wrapper--7 {
+        bottom: 8%;
+    }
+    
+    .f-wrapper--8 {
+        bottom: 6%;
+    }
+    
+    .f-wrapper--9 {
+        bottom: 4%;
     }
     
     .balloon {
